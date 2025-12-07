@@ -231,7 +231,7 @@ void app_main(void)
     ESP_ERROR_CHECK(esp_ble_gap_set_device_name(device_name));
 
     // 安全参数
-    uint32_t passkey = 123456;
+    uint32_t passkey = 161019;
     esp_ble_auth_req_t auth_req = ESP_LE_AUTH_REQ_MITM | ESP_LE_AUTH_BOND;
     esp_ble_io_cap_t iocap = ESP_IO_CAP_OUT;
 
